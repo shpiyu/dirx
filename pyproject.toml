@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dirx"
+version = "0.1.0"
+description = "CLI tool to recursively extract and summarize abstracts from all the research PDFs saved in a directory"
+authors = [
+    { name = "Piyush Ranjan", email = "piyushranjan95@gmail.com" }
+]
+license = { text = "MIT" }
+requires-python = ">=3.8"
+
+dependencies = [
+    "transformers>=4.40.0",
+    "torch>=2.2.0",
+    "sentencepiece>=0.1.99",
+    "pymupdf>=1.24.0"
+]
+
+[project.scripts]
+dirx = "dirx:main"
+
+[tool.setuptools]
+py-modules = ["dirx"]
